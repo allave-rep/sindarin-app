@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/sindarin-app/sw.js', { scope: '/sindarin-app/' })})}
